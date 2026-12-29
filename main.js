@@ -11,4 +11,3 @@ copy.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(
 const history=document.getElementById('history');let oldOpen=false;
 window.addEventListener('beforeprint',()=>{oldOpen=history.open;history.open=true});
 window.addEventListener('afterprint',()=>{history.open=oldOpen});
-document.getElementById('print').addEventListener('click',()=>window.print());
