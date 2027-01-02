@@ -21,7 +21,7 @@ const EN = {
   'impact.2': 'From Design Thinking to Execution',
   'impact.3': 'From Concept to Product Launch',
   'about.title': "Cross-disciplinary isn't just a skill.<br>It's a way of life.",
-  'about.lifeAlt': 'Tom Chen outdoors in everyday life',
+  'about.lifeAlt': 'Visual story collage of Tom Chen across education, technology, photography, and family',
   'about.caption': 'Everyday life is where design inspiration begins.',
   'about.quote': '“A cross-disciplinary creature,<br>wearing many hats along the way.”',
   'about.p1': 'Starting from a background in design, I have spent my career working at the intersection of humanity, technology, and business. My studies across visual design, advertising, and information communications—from Fu-Hsin Trade & Arts School to Chinese Culture University and Yuan Ze University—sparked a lasting exploration of design, storytelling, and digital technology.',
