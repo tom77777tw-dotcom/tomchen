@@ -26,7 +26,7 @@ const EN = {
   'about.quote': '“A cross-disciplinary creature,<br>wearing many hats along the way.”',
   'about.p1': 'Starting from a background in design, I have spent my career working at the intersection of humanity, technology, and business. My studies across visual design, advertising, and information communications—from Fu-Hsin Trade & Arts School to Chinese Culture University and Yuan Ze University—sparked a lasting exploration of design, storytelling, and digital technology.',
   'about.p2': "Over the years, I have helped shape products across Taiwan's early web, large-scale platforms, mobile apps, FinTech, e-commerce, MarTech, and EdTech—serving as Chief Product Officer, Associate Vice President, Department Head, Creative Director, and founder.",
-  'about.p3': 'Today, I focus on independent innovation research and venture building, exploring how AI can thoughtfully serve education, career exploration, family care, and everyday life. A father of three daughters who loves design, cinema, photography, and camping, I believe truly meaningful innovation always begins with understanding people.',
+  'about.p3': 'Today, I focus on independent innovation research and educational companionship ventures, exploring how AI can thoughtfully serve education, career exploration, family care, and everyday life. A father of three daughters who loves design, cinema, photography, and camping, I believe truly meaningful innovation always begins with understanding people.',
   'about.cta': 'Explore selected work',
   'expertise.title': 'What I Do Best',
   'expertise.lead': 'Helping different disciplines speak the same language—and making complex problems simple.',
